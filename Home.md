@@ -1,0 +1,1 @@
+A spec for unique IDs in distributed systems based on the Snowflake design, e.g. a coordination-based ID variant. It aims to be friendly to both machines and humans, compact, versatile and fast.
